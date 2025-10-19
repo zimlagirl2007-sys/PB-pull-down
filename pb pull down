@@ -1,0 +1,50 @@
+// this code is meant to show the value 0 when the push button isn't pressed, then show 1 once the push button is pressed 
+
+//this is a digital input program
+
+int pushButton= 13; // define the push button to pin 13 
+
+void setup() { 
+
+  // put your setup code here, to run once: 
+
+ Serial.begin(9600);  
+
+ 
+ 
+
+pinMode(pushButton, INPUT);   // define the push button as an input 
+
+ 
+ 
+
+} 
+
+ 
+ 
+
+void loop() { 
+
+ 
+ 
+
+int buttonState = digitalRead(pushButton); // read the value of the push button 
+
+Serial.print("buttonState = "); // display "button state =" on the serial monitor 
+
+Serial.println(buttonState); // display the value of the push button 
+
+ 
+ 
+
+delay(50);  // delay in between reads for stability 
+
+ 
+ 
+
+  // put your main code here, to run repeatedly: 
+
+ 
+ 
+
+} 
